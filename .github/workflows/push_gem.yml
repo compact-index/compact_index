@@ -14,7 +14,7 @@ jobs:
       - uses: rubygems/configure-rubygems-credentials@762a4b77c3300434bb57c7ce80b20e36231927aa # v2.0.0
         with:
           role-to-assume: rg_oidc_akr_keqd5sm7xsa5db2rpjj7
-      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
       - name: Set remote URL
         run: |
           # Attribute commits to the last committer on HEAD
